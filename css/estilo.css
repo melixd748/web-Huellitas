@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+
+.sobreNosotros{
+    background-color: #FBF5DD;
+}
+
+.card{
+    background-color: #f9f7f4;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 7px 13px 64px 8px rgba(0,0,0,0.48);
+    -webkit-box-shadow: 7px 13px 64px 8px rgba(0,0,0,0.48);
+    -moz-box-shadow: 7px 13px 64px 8px rgba(0,0,0,0.48);
+    padding: 10px;
+}
+
+button{
+    margin: 10px;
+    width: 90%;
+    height: 40px;
+    background-color: white;
+    border: green 3px solid;
+    border-radius: 10px;
+}
+
+.imgPerfil{
+   border-radius: 15px;
+}
+
+.mostrarCards{
+    display: flex;
+    justify-content: space-around;
+    margin: 80px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    position: sticky;
+    top: 0px;
+}
+
+.enlaces{
+    display: flex;
+    list-style: none;
+    width: 450px;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: #A5AF79;
+    height: 100px;
+}
+
+footer p{
+    margin: 0;
+    text-align: center;
+    padding: 40px;
+}
+
+h2{
+    text-align: center;
+}
+
+.sobreNosotros{
+    display: flex;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.link{
+    color: black;
+    text-decoration: none;
+    background-color: #A5AF79;
+    padding: 5px;
+    border-radius: 15px;
+    border: #656d40 1px solid;
+}
